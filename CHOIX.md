@@ -60,10 +60,9 @@ Idem dans le principe que le précédent dockerfile avec les nuances suivantes:
    3. fournie auprès de verdict et test pour auth
 
 
-## GitHub Actions
+## Publish / GitHub Actions
 
 > Le fichier Github actions est exactement celui du cours précédent mais avec quelques modifs
-
 
 1. le test pytest est retiré 
    1. car pytest est en dev
@@ -71,3 +70,9 @@ Idem dans le principe que le précédent dockerfile avec les nuances suivantes:
 2. Trivy ne fail pas le workflow
    1. pour quand même récupérer le rapport
    2. les failles restantes n'ont pas de rapport avec l'api mais l'image utilisée de base
+
+> Le scan Trivy est à retrouver dans le fichier : 
+`reports/trivy-report.zip`
+
+> L'image publiée est sur le lien suivant : 
+https://github.com/lucas-tht/verdict-api-docker-exam/pkgs/container/verdict-api
