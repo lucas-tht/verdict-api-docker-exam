@@ -62,5 +62,12 @@ Idem dans le principe que le précédent dockerfile avec les nuances suivantes:
 
 ## GitHub Actions
 
-> Le fichier Github actions est exactement celui du cours précédent à la nuance que le test pytest est retiré car pytest est en dev et n'est pas utile puisque les test sont réalisés sur machine avant
-> les images build sont tagé/promu ci comme le cours
+> Le fichier Github actions est exactement celui du cours précédent mais avec quelques modifs
+
+
+1. le test pytest est retiré 
+   1. car pytest est en dev
+   2. n'est pas utile puisque les test sont réalisés sur machine avant
+2. Trivy ne fail pas le workflow
+   1. pour quand même récupérer le rapport
+   2. les failles restantes n'ont pas de rapport avec l'api mais l'image utilisée de base

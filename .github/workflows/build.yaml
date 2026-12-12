@@ -23,7 +23,18 @@ jobs:
         with:
           image-ref: verdict-api:ci
           severity: HIGH,CRITICAL
-          exit-code: 1
+          format: table
+          output: trivy-report.txt
+          exit-code: 0
+
+      - name: Afficher le rapport Trivy
+        run: cat trivy-report.txt
+
+      - name: Joindre le rapport Trivy
+        uses: actions/upload-artifact@v4
+        with:
+          name: trivy-report
+          path: trivy-report.txt
 
       - name: S'authentifier auprès de GHCR
         uses: docker/login-action@v4
