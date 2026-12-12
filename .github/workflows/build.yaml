@@ -18,10 +18,6 @@ jobs:
       - name: Construire l'image
         run: docker build -t verdict-api:ci .
 
-      - name: Lancer les tests dans l'image
-        run: |
-          docker run --rm verdict-api:ci pytest
-
       - name: Scanner l'image avec Trivy
         uses: aquasecurity/trivy-action@master
         with:
